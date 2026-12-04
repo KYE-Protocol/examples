@@ -24,8 +24,7 @@
       "binding": {
         "trigger": "unresolvable-public-identifier",
         "marker": "data-illustrative-identifiers",
-        "baseline": 0,
-        "decay_deadline": "2026-10-28"
+        "baseline": 0
       }
     }
   ]

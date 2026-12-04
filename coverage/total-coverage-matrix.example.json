@@ -11,7 +11,6 @@
       "question": "Does every artefact carry >=1 binding (no orphan)?",
       "enforcing_gate": "test:universal-bindings-canonical",
       "baseline_key": "universal_bindings_orphans",
-      "decay_deadline": "2026-08-28",
       "target": 0,
       "current": 0,
       "note": "§0.31 Universal Bindings — true-orphan count is 0; decreases-only ratchet to strict-zero."

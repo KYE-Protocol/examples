@@ -60,8 +60,7 @@
       "operation_id": "ep_createMatter",
       "payload": {
         "node": "ep_createMatter",
-        "branch_taken": "wave-ae-phase-2-contract-only",
-        "decay_deadline": "2026-08-27"
+        "branch_taken": "wave-ae-phase-2-contract-only"
       }
     },
     {

@@ -11,7 +11,7 @@ structured contract-waypoint envelope (HTTP 501 with the
 `Phase2DeferralBody` shape) citing the §16 Phase-2 deferral.
 
 Persistence (D1), evidence packing (R2 Object Lock), Clerk SSO
-binding, and signing-key release are Phase 3 (target 2026-08-27).
+binding, and signing-key release are Phase 3 (declared, not live).
 
 ## Files
 
