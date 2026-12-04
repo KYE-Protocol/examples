@@ -13,6 +13,7 @@
   },
   "retired_baselines": [
     {
+      "retirement_id": "example_retired_ceiling",
       "key": "example_retired_ceiling",
       "entity_class": "retired-baseline",
       "retired_from_count": 3,
