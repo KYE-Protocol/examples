@@ -56,8 +56,7 @@
         "session-bounded"
       ],
       "last_assurance_review": "2026-05-01",
-      "next_assurance_review": "2026-08-01",
-      "decay_deadline": "2026-08-29"
+      "next_assurance_review": "2026-08-01"
     },
     {
       "tool_id": "kye:tool:acme-financial:sanctions-screener-sandbox",

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.framework_coverage_report.v1.json",
+  "schema_version": "kye.framework_coverage_report.v1",
+  "generated_at": "2026-12-03T00:00:00.000Z",
+  "generator": "scripts/build-coverage-dashboard.mjs",
+  "constitution_refs": [
+    "constitution/40-IMPLEMENTATION-CANONICAL.md"
+  ],
+  "summary": {
+    "frameworks": 1,
+    "total_requirements": 2,
+    "overall_coverage_pct": 50,
+    "artefacts_with_framework_tags": 0
+  },
+  "per_framework": [
+    {
+      "framework": "cert-in-directions-2022",
+      "display_name": "CERT-In Directions 2022",
+      "framework_version": "Directions dated 28 April 2022 under s.70B(6), Information Technology Act, 2000",
+      "source": "CERT-In",
+      "license": null,
+      "total": 2,
+      "declared_total": 2,
+      "coverage_pct": 50,
+      "status_counts": {
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1
+      },
+      "by_category": {
+        "Incident reporting": {
+          "total": 2,
+          "enforced": 1,
+          "designed": 0,
+          "advisory": 0,
+          "deferred": 0,
+          "out-of-scope": 1,
+          "coverage_pct": 50
+        }
+      },
+      "requirements": [
+        {
+          "requirement_id": "cert-in-directions-2022.SIX-HOUR-CLOCK",
+          "framework": "cert-in-directions-2022",
+          "title": "Specified cyber incidents reported to CERT-In within six hours of noticing",
+          "coverage_status": "enforced"
+        },
+        {
+          "requirement_id": "cert-in-directions-2022.EXAMPLE-OUT",
+          "framework": "cert-in-directions-2022",
+          "title": "A requirement owned outside KYE's authority and evidence scope",
+          "coverage_status": "out-of-scope"
+        }
+      ],
+      "resolution_framing": null
+    }
+  ],
+  "artefact_index": {}
+}

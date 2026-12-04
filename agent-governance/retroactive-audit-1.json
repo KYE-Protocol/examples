@@ -75,7 +75,6 @@
       "example_mcp_servers": []
     }
   ],
-  "decay_deadline": "2026-08-25",
   "notes": [
     "Worked-instance fixture for kye.agent.retroactive_audit.v1 — Phase 3 baseline shape.",
     "Anonymisation ON: every path trimmed to its first 2 segments; raw transcript content never committed (§33 IP/OSS line).",
