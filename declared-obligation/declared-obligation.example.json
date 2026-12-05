@@ -1,0 +1,4 @@
+{
+  "reason": "The wrangler config is a per-region binding projection that deploys nothing; it is declared non-deploying in two registries and must not be counted as a Worker.",
+  "declared_at": "2026-12-04"
+}
