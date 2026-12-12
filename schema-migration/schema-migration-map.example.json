@@ -54,9 +54,11 @@
       "legacy_filename": "audit-event.json",
       "new_id": "kye.audit.event.v1",
       "new_filename": "kye.audit.event.v1.json",
-      "status": "deprecated_pending_callsite_migration",
-      "deprecation_date": "2026-05-19",
-      "note": "Canonical replacement landed 2026-05-19 (separation-of-concerns audit §0). Legacy schema carries deprecated:true. Runtime call sites in admin functions + widgets + mobile demo retain the audit_event_id field name and must migrate before legacy schema deletion."
+      "status": "shipped",
+      "legacy_retained": {
+        "reason": "The canonical kye.audit.event.v1 landed 2026-05-19 and audit-event.json carries deprecated:true and supersededBy. It stays on disk because runtime call sites in admin functions, widgets and the mobile demo still read the audit_event_id field name.",
+        "declared_at": "2026-12-12"
+      }
     },
     {
       "legacy_filename": "proof-bundle.json",
