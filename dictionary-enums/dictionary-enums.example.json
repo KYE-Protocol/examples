@@ -7,6 +7,7 @@
     "obligation-frequency": "once",
     "obligation-severity": "critical",
     "relationship-cardinality": "one-to-one",
+    "relationship-type": "produces",
     "promotion-rollout-strategy": "instant",
     "epistemic-status": "declared",
     "enum-projection-selector-field": "term"
