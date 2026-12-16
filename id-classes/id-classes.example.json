@@ -1,0 +1,21 @@
+{
+  "ids": {
+    "agent": "kye:agent:a",
+    "concept": "kye:concept:a",
+    "cred": "kye:cred:a",
+    "del": "kye:del:a",
+    "dictionary": "kye:dictionary:a",
+    "ent": "kye:ent:a",
+    "gate": "kye:gate:a",
+    "manifest": "kye:manifest:a",
+    "page": "kye:page:a",
+    "product": "kye:product:a",
+    "registry": "kye:registry:a",
+    "schema": "kye:schema:a",
+    "scp": "kye:scp:a",
+    "sku": "kye:sku:a",
+    "td": "kye:td:a",
+    "tenant": "kye:tenant:a",
+    "term": "kye:term:a"
+  }
+}
