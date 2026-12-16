@@ -1,0 +1,14 @@
+{
+  "enums": {
+    "severity": "info",
+    "publication-policy": "private",
+    "engagement-type": "pilot",
+    "obligation-verifiable-by": "self-attestation",
+    "obligation-frequency": "once",
+    "obligation-severity": "critical",
+    "relationship-cardinality": "one-to-one",
+    "promotion-rollout-strategy": "instant",
+    "epistemic-status": "declared",
+    "enum-projection-selector-field": "term"
+  }
+}
