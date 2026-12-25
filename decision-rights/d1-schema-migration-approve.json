@@ -5,7 +5,7 @@
   "holder": {
     "entity_id": "kye:org:kye_protocol:publisher",
     "holder_kind": "organisation",
-    "role_label": "KYE Protocol Ltd"
+    "role_label": "KYE Protocol™"
   },
   "on_behalf_of": "kye:org:kye_protocol:publisher",
   "decision_class": "kye:decision-class:d1-schema-migration",
