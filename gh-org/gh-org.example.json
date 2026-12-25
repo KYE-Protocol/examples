@@ -4,10 +4,17 @@
   "version": "1.0",
   "generated_at": "2026-05-31T00:00:00Z",
   "constitution_ref": "constitution/05-GITHUB.md",
+  "repository": "kye:gh:example-repo",
   "notes": [
     "Illustrative kye.gh_org.v1 instance. The canonical full registry lives at internal"
   ],
   "entries": [
+    {
+      "id": "kye:gh:example-repo",
+      "kind": "repo",
+      "name": "KYE-Protocol/examples",
+      "description": "Illustrative."
+    },
     {
       "id": "kye:gh:example",
       "kind": "label",
