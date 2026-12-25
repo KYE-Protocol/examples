@@ -19,8 +19,7 @@
     }
   },
   "evidence": {
-    "ledger": "the per-gate verdict ledger written by the gate runner at emission",
-    "note": "Obligation verdicts derive from that ledger plus the sweep's own probes — no obligation is satisfied by declaration."
+    "note": "An obligation is evidenced by the sweep's own probe, or by a gate the chain runs — no obligation is satisfied by declaration."
   },
   "classes": [
     {

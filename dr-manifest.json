@@ -3,7 +3,7 @@
   "schema_version": "kye.dr_manifest.v1",
   "description": "Disaster-recovery manifest. Published at https://kyeprotocol.com/.well-known/kye-dr.json so any client (regulator, auditor, customer) can discover the backup hosts + alternate domains during a primary outage. Constitution §0.4 — banking-grade requires no S1 SPOF; this manifest is the public registry of mitigations.",
   "publisher": {
-    "name": "KYE Protocol Ltd",
+    "name": "KYE Protocol™",
     "url": "https://kyeprotocol.com/"
   },
   "primary": {
