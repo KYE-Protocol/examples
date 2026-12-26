@@ -9,6 +9,7 @@
   "decision": "decision-sample",
   "comment": "comment-sample",
   "channel": "channel-sample",
+  "signature_json": null,
   "decision_id": "decision_id-sample",
   "evidence_pack_id": "evidence_pack_id-sample",
   "decided_at": "decided_at-sample"

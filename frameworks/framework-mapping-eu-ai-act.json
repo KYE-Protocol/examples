@@ -38,7 +38,7 @@
       "label": "Human oversight",
       "state": "enforced",
       "kye_artefacts": [
-        "WebAuthn step-up",
+        "Passkey-signed approval",
         "Authority Gate"
       ]
     },

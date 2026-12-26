@@ -1,0 +1,18 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.passkeys.v1.json",
+  "passkey_id": "kye:passkey:3f0c2f0e-6a1d-4b7e-9a53-0d6f3a1f7c21",
+  "tenant_id": "kye:tenant:org_northwind",
+  "person_id": "user_treasury_lead",
+  "credential_id": "q8mB2n0Zc5kF1vTtR7yXwA",
+  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE",
+  "algorithm": -7,
+  "sign_count": 0,
+  "synced": 1,
+  "label": "My phone",
+  "created_at": "2026-12-26T18:00:00.000Z",
+  "last_used_at": null,
+  "removed_at": null,
+  "removed_by": null,
+  "decision_id": "kye:decision:8f9db130361f80ae9bb586df",
+  "evidence_pack_id": "kye:evidence-pack:2336a81520845911ece951f9"
+}
