@@ -1,24 +1,18 @@
 {
   "schema_version": "kye.developer.webhook_event.v1",
-  "event_id": "kye:evt:acme.example:01J4P9600G8HHIIJJKKKKKKKKKK",
+  "event_id": "kye:evt:evidence-pack-sealed:3f9a1c5e7b2d4860a1b2c3d4",
   "event_class": "kye.evidence.pack.sealed",
   "occurred_at": "2026-05-08T14:00:30Z",
   "tenant": {
-    "tenant_id": "kye:tenant:acme.example",
-    "trust_domain": "acme.example"
+    "tenant_id": "kye:tenant:acme.example"
   },
   "delivery_id": "dlv_01J4P9600G8HHIIJJKKKKKKKKKK",
   "severity": "info",
   "payload": {
-    "evidence_pack_id": "kye:evidence-pack:acme.example:01J4P9500F7G",
-    "decision_id": "kye:decision:01J4P9500F7G",
-    "decision_map_id": "kye:decision-map:01J4P9500F7G",
-    "schema_version": "kye.evidence.pack.v1",
-    "shape": "kye.evidence.credit-decisioning.v1",
-    "retention_days": 2555,
-    "sealed_at": "2026-05-08T14:00:30Z",
-    "seal": "sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
-    "size_bytes": 47832
+    "evidence_pack_id": "kye:evidence-pack:3f9a1c5e7b2d4860a1b2c3d4",
+    "decision_id": "kye:decision:7c2e9b4d1f6a8035c4d5e6f7",
+    "content_hash": "sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "sealed_at": "2026-05-08T14:00:30Z"
   },
   "signature": {
     "alg": "redacted",
