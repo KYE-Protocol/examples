@@ -75,10 +75,10 @@
       "owner_role": "security.governance"
     },
     {
-      "id": "p4-2-webauthn-stepup",
+      "id": "p4-2-passkey-signed-approvals",
       "section": "p4.2.security",
-      "title": "WebAuthn step-up middleware",
-      "description": "Server-side step-up middleware with operation-hash binding, 90-second TTL, MAC integrity, and UV requirement.",
+      "title": "Passkey-signed approvals",
+      "description": "Approving a held action requires a signature by the approver's own passkey over a single-use statement that names the action, with user verification.",
       "framework_refs": ["PSD2 Art. 1(1)", "NIS2 Art. 21(2)(j)", "DORA Art. 9(4)"],
       "constitution_refs": ["12-PURPOSE-PERMISSION.md §9"],
       "status": "pass",
