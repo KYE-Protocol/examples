@@ -10,7 +10,7 @@
   "audit_event_id": "kye:aud:acme.example:01JYAUDPDC000000000000XZ",
   "see_also": [
     "https://kye.dev/errors/scope_attenuation_violation",
-    "https://kye-protocol.github.io/whitepaper.html#model"
+    "https://kyeprotocol.com/whitepaper.html#model"
   ],
   "obligations_violated": []
 }
