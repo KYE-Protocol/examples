@@ -1,0 +1,13 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.sealed_build.v1.json",
+  "schema": "kye.sealed_build.v1",
+  "repository": "Example-Org/site",
+  "commit": "3f1c9a7be2d04c58a6b1f0e9d7c2a45b8e6f1d03",
+  "pull_request": 12,
+  "decided_head": "9b2e7d41c05a8f36e1d4b7a9c8f2035e6d71a4bc",
+  "archive_sha256": "5f8a1c3e7d9b2046af51c8e2b7d3f6091a4c5e8b7f20d9316ce4a58b1d7f3e02",
+  "archive_bytes": 17773241,
+  "run_id": "52000000001",
+  "run_attempt": "1",
+  "received_at": "2026-12-27T11:00:00Z"
+}

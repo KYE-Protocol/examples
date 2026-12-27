@@ -1,0 +1,5 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.r2.kye_sealed_builds.v1.json",
+  "key": "kye_sealed_builds/sample-key",
+  "body": {}
+}
