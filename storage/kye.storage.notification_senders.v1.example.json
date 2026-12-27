@@ -1,0 +1,6 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.notification_senders.v1.json",
+  "channel": "push",
+  "public_key": "BLc4xRzKlKORKWlbdgFaBrrPK3ydWAHo4M0gs0i1oEKgPpWC5cW8OCzVrOQRv-1npXRWk8udnW3oYhIO4475rds",
+  "created_at": "2026-12-27T18:00:00.000Z"
+}

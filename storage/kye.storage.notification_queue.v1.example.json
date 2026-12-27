@@ -1,0 +1,12 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.notification_queue.v1.json",
+  "id": "0b6f5a52-6a54-4d0e-9f0a-1f6f0a4f2c11|kye:action-proposal:969ebabb-34cd-4ea3-bd85-b331c77005ba",
+  "tenant_id": "kye:tenant:org_northwind",
+  "subscription_id": "0b6f5a52-6a54-4d0e-9f0a-1f6f0a4f2c11",
+  "payload": "{\"event\":\"approval.requested\"}",
+  "attempts": 1,
+  "last_status": "sent",
+  "last_attempt_at": "2026-12-27T18:01:00.000Z",
+  "sent_at": "2026-12-27T18:01:00.000Z",
+  "subject": "kye:action-proposal:969ebabb-34cd-4ea3-bd85-b331c77005ba"
+}
