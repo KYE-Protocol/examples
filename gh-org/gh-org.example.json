@@ -5,6 +5,12 @@
   "generated_at": "2026-05-31T00:00:00Z",
   "constitution_ref": "constitution/05-GITHUB.md",
   "repository": "kye:gh:example-repo",
+  "governance_check": {
+    "name": "KYE Governance",
+    "app_slug": "example-governance-app",
+    "approved_by": "kye:identity:owner:example",
+    "approved_at": "2026-12-27"
+  },
   "notes": [
     "Illustrative kye.gh_org.v1 instance. The canonical full registry lives at internal"
   ],
