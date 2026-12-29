@@ -15,6 +15,25 @@
     "canvas": "A page-owned drawing surface.",
     "behaviour_script": "A page-specific behaviour script that is not canonical chrome."
   },
+  "look": {
+    "viewports": [
+      "390x844",
+      "1440x900"
+    ],
+    "surfaces": {
+      "app": "signed-in",
+      "admin": "signed-in",
+      "dev": "visitor",
+      "sandbox": "visitor",
+      "status": "visitor",
+      "widgets": "visitor",
+      "oss": "visitor",
+      "sales": "visitor",
+      "mobile": "visitor"
+    },
+    "rows_per_list": 30,
+    "reason": "Every page a change alters is opened with a filled tenant at a phone's and a desktop's size, and what is on it is written in words before the merge is decided."
+  },
   "kinds": [
     {
       "kind": "landing",
