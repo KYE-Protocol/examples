@@ -17,7 +17,7 @@
       "constitution/13-RESILIENCE-LOOP.md"
     ]
   },
-  "coverage_status": "enforced",
+  "coverage_status": "designed",
   "verification": {
     "npm_gate": "test:audit-chain-emission-coverage"
   },
