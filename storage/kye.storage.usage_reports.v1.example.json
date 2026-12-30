@@ -1,0 +1,18 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.usage_reports.v1.json",
+  "id": "kye:meter-event:sample",
+  "tenant_id": "kye:tenant:sample",
+  "meter_class": "meter_class-sample",
+  "window_start": "window_start-sample",
+  "window_end": "window_end-sample",
+  "quantity": 1,
+  "state": "open",
+  "attempts": 0,
+  "created_at": "created_at-sample",
+  "last_attempt_at": "last_attempt_at-sample",
+  "first_unanswered_at": "first_unanswered_at-sample",
+  "last_error": "last_error-sample",
+  "confirmed_at": "confirmed_at-sample",
+  "event_json": "{}",
+  "signing_pubkey_b64": "signing_pubkey_b64-sample"
+}
