@@ -1176,13 +1176,6 @@
       "notes": "Freemium 'seeing is believing' product: a customer uploads their own ontology / taxonomy / glossary / control framework and KYE cross-maps each term against the §70 framework + jurisdiction spine and the §55 taxonomy, returning a per-term verdict (aligned / divergent / gap / conflict), an alignment + coverage score and a gap list. Deterministic + replay-proof; KYE maps and flags, never asserts the customer's domain truth (§0/§70 honesty bar). Free report runs in-browser; the paid tier (KYE-ONTOLOGY-CROSSMAP-001) adds the §13 Evidence Pack™ seal + ongoing sync. Constitution §55 + §70 + §13."
     },
     {
-      "id": "kye-mas-mindforge-banking-authority-pack",
-      "entity_class": "public-vocabulary-trademarks",
-      "term": "KYE MAS MindForge Banking Authority Pack",
-      "class": "wordmark",
-      "notes": "§49 §9 sector-pilot product (KYE-PILOT-MAS-MINDFORGE-001) operationalising the MAS Project MindForge AI Risk Management: Operationalisation Handbook at runtime for Singapore financial institutions — the three human-oversight modes as machine-enforceable finality gates, the AI action-authority inventory, escalation-before-finality, external/vendor-AI authority binding, and replay-provable provenance on every consequential AI action. KYE operationalises MindForge — it does not replace it (§0.25 integrate-not-compete). Constitution §49 §9 + §68."
-    },
-    {
       "id": "kye-occ-filing-readiness-pack",
       "entity_class": "public-vocabulary-trademarks",
       "term": "KYE OCC Filing Readiness Pack",

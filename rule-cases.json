@@ -1,0 +1,31 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.rule_cases.v1.json",
+  "rule_pack_id": "kye:rule-pack:payments-evidence",
+  "fixtures": [
+    {
+      "id": "refund-without-recorded-authority-refused",
+      "rule_id": "kye:rule:refund_authority_recorded",
+      "input": {
+        "action": {
+          "refund": {
+            "authority_recorded": false
+          }
+        }
+      },
+      "expected_effect": "refuse",
+      "expected_reason_code": "refund_authority_missing"
+    },
+    {
+      "id": "refund-with-recorded-authority-allowed",
+      "rule_id": "kye:rule:refund_authority_recorded",
+      "input": {
+        "action": {
+          "refund": {
+            "authority_recorded": true
+          }
+        }
+      },
+      "expected_effect": "allow"
+    }
+  ]
+}
