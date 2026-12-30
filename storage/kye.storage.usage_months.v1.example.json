@@ -1,0 +1,7 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.usage_months.v1.json",
+  "tenant_id": "kye:tenant:sample",
+  "meter_class": "agent_action",
+  "since": "2026-12-01T00:00:00.000Z",
+  "quantity": 31
+}
