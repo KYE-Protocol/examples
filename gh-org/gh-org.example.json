@@ -8,6 +8,7 @@
   "governance_check": {
     "name": "KYE Governance",
     "app_slug": "example-governance-app",
+    "landings": "https://acme.example/landed",
     "approved_by": "kye:identity:owner:example",
     "approved_at": "2026-12-27"
   },
