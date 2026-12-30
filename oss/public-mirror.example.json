@@ -31,7 +31,14 @@
       "count_key": "public_schemas",
       "note": "Reached `published` only once the repository CARRIED the content — an empty repository does not satisfy the state.",
       "verified_at": "2026-08-03",
-      "verified_by": "content published and confirmed by clone"
+      "verified_by": "content published and confirmed by clone",
+      "huggingface": {
+        "repo": "KYE-Protocol/schemas",
+        "tags": [
+          "json-schema",
+          "ai-governance"
+        ]
+      }
     },
     {
       "mirror_id": "kye:public-mirror:webhook-verifier-go",
@@ -44,6 +51,14 @@
       "note": "Neither a repository nor a published URL exists; the row is tracked so the gap stays visible instead of being advertised. A `not-published` row never names its source path on a public surface (§33).",
       "verified_at": "2026-08-03",
       "verified_by": "github org enumeration"
+    }
+  ],
+  "forwards": [
+    {
+      "repo": "KYE-Protocol/an-earlier-page",
+      "kind": "dataset",
+      "to": "https://kyeprotocol.com/huggingface/",
+      "reason": "The page was a second copy of the one on the site."
     }
   ]
 }
