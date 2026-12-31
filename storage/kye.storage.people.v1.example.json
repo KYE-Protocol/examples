@@ -1,0 +1,7 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.people.v1.json",
+  "person_id": "kye:person:7d1c0b52-3f0e-4a86-9c1d-51f2f7a0c9e4",
+  "email": "treasury.lead@northwind.example",
+  "created_at": "2026-12-31T03:00:00.000Z",
+  "removed_at": null
+}

@@ -17,5 +17,6 @@
   "rotated_from": "rotated_from-sample",
   "rotated_at": "rotated_at-sample",
   "ip_allowlist": "ip_allowlist-sample",
-  "heartbeat_json": "{}"
+  "heartbeat_json": "{}",
+  "agent_id": "kye:agent:customer-checks"
 }
