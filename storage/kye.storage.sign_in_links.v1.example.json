@@ -1,0 +1,16 @@
+{
+  "$schema": "https://kyeprotocol.com/schemas/kye.storage.sign_in_links.v1.json",
+  "link_id": "kye:sign-in-link:0a4b8f8e-52a5-4c8b-9d34-7f0f3d0a8c11",
+  "token_digest": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea",
+  "ask_digest": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+  "code_digest": "252f10c83610ebca1a059c0bae8255eba2f95be4d1d7bcfa89d7248a82d9f111",
+  "code_tries": 0,
+  "email": "treasury.lead@northwind.example",
+  "person_id": "kye:person:7d1c0b52-3f0e-4a86-9c1d-51f2f7a0c9e4",
+  "tenant_id": "kye:tenant:org_northwind",
+  "accepted": "[\"terms\",\"privacy\"]",
+  "source": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+  "created_at": "2026-12-31T03:00:00.000Z",
+  "expires_at": "2026-12-31T03:15:00.000Z",
+  "used_at": null
+}
