@@ -1,6 +1,8 @@
 {
   "schema": "kye.entity_registration.v1",
   "entity_id": "kye:ent:kyeprotocol:endpoint:runtime-evaluate",
+  "kind": "service",
+  "handle": "runtime-evaluate",
   "entity_type": "endpoint",
   "trust_domain_id": "kye:trust-domain:kyeprotocol",
   "display_name": "POST /api/v1/runtime/evaluate",

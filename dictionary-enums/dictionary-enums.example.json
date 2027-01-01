@@ -10,6 +10,7 @@
     "relationship-type": "produces",
     "promotion-rollout-strategy": "instant",
     "epistemic-status": "declared",
-    "enum-projection-selector-field": "term"
+    "enum-projection-selector-field": "term",
+    "entity-kind": "human"
   }
 }

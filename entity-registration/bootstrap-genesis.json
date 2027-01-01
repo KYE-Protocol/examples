@@ -1,6 +1,8 @@
 {
   "schema": "kye.entity_registration.v1",
   "entity_id": "kye:ent:kyeprotocol:organisation:kye-protocol",
+  "kind": "organisation",
+  "handle": "kye-protocol",
   "entity_type": "organisation",
   "trust_domain_id": "kye:trust-domain:kyeprotocol",
   "display_name": "KYE Protocol",
