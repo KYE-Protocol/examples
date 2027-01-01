@@ -1,0 +1,13 @@
+{
+  "schema": "kye.entity_registration.v1",
+  "entity_id": "kye:ent:packauth:machine:cold-room-sensor",
+  "kind": "machine",
+  "handle": "cold-room-1",
+  "entity_type": "sensor",
+  "trust_domain_id": "kye:trust-domain:packauth",
+  "display_name": "Cold room sensor",
+  "registered_by_entity_id": "kye:ent:packauth:organisation:packauth",
+  "basis": "self_registration",
+  "consequential_action_classes": [],
+  "labels": []
+}

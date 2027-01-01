@@ -1,6 +1,8 @@
 {
   "schema": "kye.entity_registration.v1",
   "entity_id": "kye:ent:packauth:organisation:acme-foods",
+  "kind": "organisation",
+  "handle": "acme-foods",
   "entity_type": "organisation",
   "trust_domain_id": "kye:trust-domain:packauth",
   "display_name": "Acme Foods",
